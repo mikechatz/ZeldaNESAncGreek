@@ -1,3 +1,4 @@
+
   ,__ __     _           , __ ______                ____ _                      ____  
  /|  |  | o | |      () /|/  (_) |                 |    | |       o            |      
   |  |  |   | |  _   /\/||___/   |,_   __,   _  _  |___ | | __,_|_   __  _  _  |___   
@@ -211,12 +212,10 @@ Legend of Zelda»:	       |  gend of Zelda":
   Nintendo.
 
 - Η MikeGRTran5lation5 δε σχετίζεται με τους παράνομους ιστοχώρους
-  διαμοιρασμού ROM. Παρέχει δε μόνο επιθέματα μετάφρασης που προορί-
-  ζονται για ROM που οι χρήστες κατέχουν ήδη, είτε ως προσωπικό α-
-  ντίγραφο κασέτας-δίσκου είτε από προγράμματα που δεν δύνανται να
-  τύχουν εμπορικής εκμεταλλεύσεως πλέον λόγω παλαιότητας («abandon-
-  ware"). Η MikeGRTran5lation5 καταδικάζει την πειρατεία προγραμμά-
-  των ή ROM.
+  διαμοιρασμού ROM. Παρέχει δε μόνο επιθέματα μετάφρασης που
+  προορίζονται για αντίγραφα που οι χρήστες έχουν αποκτήσει
+  νόμιμα. Η MikeGRTran5lation5 καταδικάζει την πειρατεία
+  προγραμμάτων ή ROM.
 
 - Η MikeGRTran5lation5 δεν εγγυάται ότι τα προϊόντα της θα λειτουρ-
   γήσουν σε όλους τους Η/Υ και για όλους τους χρήστες.
@@ -264,12 +263,10 @@ Legend of Zelda»:	       |  gend of Zelda":
   affiliated with Nintendo Co. Ltd. or any other company. The
   Legend of Zelda is a trademark of Nintendo.
 
-- MikeGRTran5lation5 is not affiliated with illicit ROM distri-
-  buting sites. It provides only translation patches which are
-  intended for usage with ROMs that users already own, either
-  as a personal copy of cartridge-disc or from softwares that
-  will not be commercially exploited due to oldness ("abandonwa-
-  re"). MikeGRTran5lation5 condemns software or ROM piracy.
+- MikeGRTran5lation5 is not affiliated with illicit ROM
+  distributing sites. It provides only translation patches which
+  are intended for copies that users have obtained legally.
+  MikeGRTran5lation5 condemns software or ROM piracy.
 
 - MikeGRTran5lation5 does not guarantee that its products will
   operate correctly on every Computer and for every user.
